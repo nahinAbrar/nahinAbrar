@@ -1,93 +1,62 @@
-<a href="https://visitcount.itsvg.in">
-  <img align="right" src="https://visitcount.itsvg.in/api?id=nahinAbrar&label=Visitors&color=1&icon=6&pretty=true" />
-</a>
-
+<!-- The artwork is built by scripts/build_art.py and stored in assets/, so it does not depend on outside services. -->
 
 <div align="center">
- 
-<img align="center" alt="Coding" width="600" src="https://cdn.dribbble.com/users/4382412/screenshots/15633275/media/085a014ebebde73e5cd510c93941f49a.gif">
 
- </div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/hero-light.svg" width="880" alt="NAHIN drawn as a feature map, with two detections: web developer and vision researcher. I build for the web and teach machines to see."></picture>
 
-  <hr/>
+<a href="https://nahin-abrar.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/btn-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/btn-portfolio-light.svg" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/nahin-abrar-nh21"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/btn-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/btn-linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="mailto:asmnahin21@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/btn-email-dark.svg"><img src="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/btn-email-light.svg" alt="Email me"></picture></a>
 
-<h1 align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Moderustic&weight=500&size=38&pause=1000&color=2C3E50&center=true&vCenter=true&width=435&lines=Hi+There!!+%F0%9F%91%8B;I'm+Asm+Nahin;aka+Nahin+Abrar" alt="Typing SVG" /></a>
-</h1>
-
-<h3 align="center">A recent graduate from AUST</h3>
-<h3 align="center">I'm a passionate Web Developer and also a Computer Vision Researcher</h3>
-
-<br/>
-
-<div align="center">
- 
-
- 🔭 I’m also working on some research on computer vision
- 
- 🌱 I’m currently learning **MERN, Next.Js, LLM, Transformer Models**
-
-💬 Ask me about **Next.js, TypeScript, MongoDB... or anything [here](https://www.linkedin.com/in/nahin-abrar-nh21)**
-
-⚡ Fun fact **In "The Matrix," the iconic green code on the screens was actually created using symbols from a sushi cookbook.**
-
- </div>
- 
-<div align="center"> 
-  <a href="mailto:asmnahin21@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/nahin-abrar-nh21" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://nahinabrar.github.io/nahin-abrar-minimal/" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-1BC9C?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
-  </a>
 </div>
 
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
+## Model card
+
+```yaml
+model: Asm Nahin                # aka Nahin Abrar
+heads:
+  - web developer
+  - computer vision researcher
+pretrained_on: CSE, Ahsanullah University of Science and Technology
+fine_tuning_on: [MERN, Next.js, LLMs, Transformer models]
+ask_me_about: [Next.js, TypeScript, MongoDB, "...or anything"]
+fun_fact: The green code in The Matrix came from a sushi cookbook.
+```
+
+## Forward pass
+
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=react,bootstrap,html,css,vscode,github,figma,tailwind,git,redux,redis,nodejs,npm" />
-    <img src="https://skillicons.dev/icons?i=nodejs,python,javascript,typescript,express,firebase,mongodb,cpp,nextjs,latex" /><br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/stack-dark.svg"><img src="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/stack-light.svg" width="880" alt="My stack drawn as a neural network. JavaScript, TypeScript, Python, C++. React, Next.js, Tailwind, Redux, Figma. Node.js, Express, MongoDB, Redis, Firebase. PyTorch, TensorFlow, OpenCV, YOLO."></picture>
+
+Also in the toolbox: HTML, CSS, Bootstrap, Git, GitHub, npm, VS Code and LaTeX
+
 </div>
 
-<br/>
-<hr/>
+## Things I've built
 
 <div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/salesp07/salesp07/output/github-contribution-grid-snake.svg" />
-  
-  <br/><br/><br/>
+
+<a href="https://github.com/nahinAbrar/hybrid-research-paper-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/card-rag-dark.svg"><img src="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/card-rag-light.svg" width="410" alt="Paper RAG: ask a research paper questions and get answers with the evidence. Python, Gemini, ChromaDB."></picture></a>
+<a href="https://github.com/nahinAbrar/Plant-Disease-Detection-from-Leaf-Images"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/card-leaf-dark.svg"><img src="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/card-leaf-light.svg" width="410" alt="Leaf Disease Detector: YOLOv5 and YOLOv8 spotting sick leaves, best F1-score 88%."></picture></a>
+<a href="https://github.com/nahinAbrar/suburbiaa-skate"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/card-skate-dark.svg"><img src="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/card-skate-light.svg" width="410" alt="Suburbia Skate: a skate shop with a live 3D board customizer. Next.js, Three.js, Prismic."></picture></a>
+<a href="https://github.com/nahinAbrar/CodeLoomAcademy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/card-academy-dark.svg"><img src="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/main/assets/card-academy-light.svg" width="410" alt="CodeLoom Academy: a full learning platform with courses, payments and live notifications. Next.js, MongoDB, Redis, Stripe."></picture></a>
+
 </div>
 
-<hr/>
+## My contributions, one bite at a time
 
-<h2 align="center">⚡ Stats ⚡</h2>
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/nahinAbrar/nahinAbrar/output/github-contribution-grid-snake.svg" width="880" alt="A snake eating my GitHub contributions"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-asm-nahins-projects.vercel.app/?user=nahinAbrar&amp;hide_border=true&amp;hide_current_streak=true&amp;border_radius=6&amp;background=0F141B&amp;stroke=30363D&amp;sideNums=FDE725&amp;sideLabels=E6EDF3&amp;dates=8B949E"><img src="https://github-readme-streak-stats-asm-nahins-projects.vercel.app/?user=nahinAbrar&amp;hide_border=true&amp;hide_current_streak=true&amp;border_radius=6&amp;background=F9FAFB&amp;stroke=D1D9E0&amp;sideNums=440154&amp;sideLabels=1F2328&amp;dates=59636E" width="410" alt="Total contributions and longest streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-git-main-asm-nahins-projects.vercel.app/api/top-langs/?username=nahinAbrar&amp;hide=HTML&amp;langs_count=8&amp;layout=compact&amp;size_weight=0.5&amp;count_weight=0.5&amp;exclude_repo=github-readme-stats&amp;hide_border=true&amp;border_radius=6&amp;bg_color=0F141B&amp;title_color=FDE725&amp;text_color=E6EDF3"><img src="https://github-readme-stats-git-main-asm-nahins-projects.vercel.app/api/top-langs/?username=nahinAbrar&amp;hide=HTML&amp;langs_count=8&amp;layout=compact&amp;size_weight=0.5&amp;count_weight=0.5&amp;exclude_repo=github-readme-stats&amp;hide_border=true&amp;border_radius=6&amp;bg_color=F9FAFB&amp;title_color=440154&amp;text_color=1F2328" width="350" alt="Most used languages"></picture>
+
 <br>
-<div align=center>
-  <img width=390 src="https://github-readme-streak-stats-asm-nahins-projects.vercel.app/?user=nahinAbrar&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats-git-main-asm-nahins-projects.vercel.app/api?username=nahinAbrar&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=325 align="center" src="https://github-readme-stats-git-main-asm-nahins-projects.vercel.app/api/top-langs/?username=nahinAbrar&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
+
+**Got something to build, or something to teach a machine?** I'm always open to work and collaboration. [Say hi](mailto:asmnahin21@gmail.com).
+
+<img src="https://komarev.com/ghpvc/?username=nahinAbrar&amp;label=visitors&amp;style=flat-square&amp;color=31688e" alt="Profile visitors">
+
 </div>
-
-<br/><br/>
-
-<hr/>
-
-<br/>
-
-<h1 align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titilium+Web&weight=500&size=23&pause=1000&color=E74C3C&background=BDC3C700&center=true&vCenter=true&width=435&lines=Thank+you+for+visiting;Contact+me+for+any+collaboration!;I'm+Always+open+to+work" alt="Typing SVG" /></a>
-</h1>
-
-<br/>
-
-
-
-<br/>
